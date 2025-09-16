@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Automated Node.js App Deployment",
+    "desc": "An Ansible-based playbook to deploy a Node.js application to remote VMs via SSH: copy & extract build, install Node.js & npm, and run the app as a background service.",
+    "image": "nodejs_deploy",
+    "category": "devops",
+    "links": {
+      "view": "https://github.com/muhamednasser99/Node.js_App",
+      "code": "https://github.com/muhamednasser99/Node.js_App"
+    }
+  },
+  {
+    "name": "SDN & SD-WAN (GNS3)",
+    "desc": "Graduation project: SDN/SD-WAN lab with Viptela/VMware and hybrid switches in GNS3 for centralized management and failover.",
+    "image": "sdn_sdwan",
+    "category": "networking",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  }
+]

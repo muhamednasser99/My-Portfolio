@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Linux",
+    "icon": "https://img.icons8.com/color/48/linux--v1.png"
+  },
+  {
+    "name": "Bash Scripting",
+    "icon": "https://img.icons8.com/ios-filled/50/console.png"
+  },
+  {
+    "name": "Docker",
+    "icon": "https://img.icons8.com/color/48/docker.png"
+  },
+  {
+    "name": "Ansible",
+    "icon": "https://img.icons8.com/color/48/ansible.png"
+  },
+  {
+    "name": "Jenkins (CI/CD)",
+    "icon": "https://img.icons8.com/color/48/jenkins.png"
+  },
+  {
+    "name": "Git/GitHub",
+    "icon": "https://img.icons8.com/ios-filled/50/github.png"
+  },
+  {
+    "name": "AWS (EC2/S3/IAM)",
+    "icon": "https://img.icons8.com/color/48/amazon-web-services.png"
+  },
+  {
+    "name": "Networking",
+    "icon": "https://img.icons8.com/dusk/64/networking-manager.png"
+  },
+  {
+    "name": "VMware",
+    "icon": "https://img.icons8.com/color/48/vmware.png"
+  },
+  {
+    "name": "Windows Server & AD",
+    "icon": "https://img.icons8.com/?size=70&id=9928&format=png&color=000000"
+  },
+  {
+    "name": "GNS3",
+    "icon": "https://img.icons8.com/ios-filled/50/network.png"
+  },
+  {
+    "name": "SDN / SD-WAN",
+    "icon": "https://img.icons8.com/ios-filled/50/switch.png"
+  }
+]
